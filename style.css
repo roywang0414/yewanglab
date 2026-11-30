@@ -72,3 +72,16 @@
 
 
 
+
+/* Supplied research diagrams: show the complete artwork without cropping. */
+.research-theme-images .theme-image-frame{height:auto;padding:0;background:transparent}
+.research-theme-images .theme-image-frame img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
+.research-theme-images figure:last-child{grid-column:1 / -1}
+.research-theme-images figure:last-child h3{min-height:0}
+.research-theme-images figcaption{margin-top:14px}
+.research-theme-images figcaption a{font-size:14px}
+@media(max-width:760px){.research-theme-images figure:first-child .theme-image-frame{min-height:0}.research-theme-images figure:last-child{grid-column:auto}}
+
+/* Center the third diagram beneath the gap between the top two diagrams. */
+.research-theme-images figure:last-child{grid-column:1 / -1;width:calc((100% - 30px) / 2);justify-self:center}
+@media(max-width:760px){.research-theme-images figure:last-child{grid-column:auto;width:100%}}
