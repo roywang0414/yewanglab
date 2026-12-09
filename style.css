@@ -83,5 +83,5 @@
 @media(max-width:760px){.research-theme-images figure:first-child .theme-image-frame{min-height:0}.research-theme-images figure:last-child{grid-column:auto}}
 
 /* Center DICER1 beneath the two top-row research diagrams. */
-.research-theme-images figure:last-child{grid-column:1 / -1;width:calc((100% - 30px) / 2);justify-self:center}
+.research-theme-images figure:last-child{grid-column:auto;width:100%;justify-self:stretch}
 @media(max-width:760px){.research-theme-images figure:last-child{grid-column:auto;width:100%}}
